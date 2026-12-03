@@ -3,6 +3,10 @@ rm -rf feeds/luci/applications/luci-app-openclash
 rm -rf feeds/luci/applications/luci-app-passwall2
 rm -rf feeds/luci/applications/luci-app-passwall
 rm -rf feeds/luci/themes/luci-theme-argon
+git clone https://github.com/Openwrt-Passwall/openwrt-passwall.git
+cp -r openwrt-passwall/luci-app-passwall package/
+git clone https://github.com/Openwrt-Passwall/openwrt-passwall-packages.git
+cp -r openwrt-passwall-packages package/
 #rm -rf feeds/luci/themes/luci-theme-argon-mod
 #git clone -b 18.06 https://github.com/jerrykuku/luci-theme-argon.git package/luci-theme-argon
 git clone https://github.com/jerrykuku/luci-theme-argon.git package/luci-theme-argon
@@ -22,7 +26,7 @@ rm -rf feeds/packages/net/curl
 git clone https://github.com/sbwml/feeds_packages_net_curl feeds/packages/net/curl
 
 # 修改内核版本
-#sed -i 's/KERNEL_PATCHVER:=6.6/KERNEL_PATCHVER:=6.12/g' target/linux/x86/Makefile
+sed -i 's/KERNEL_PATCHVER:=6.18/KERNEL_PATCHVER:=7.3/g' target/linux/x86/Makefile
 
 rm -rf feeds/packages/net/chinadns-ng
 rm -rf feeds/packages/net/dns2socks
