@@ -26,9 +26,9 @@ sed -i 's/# CONFIG_PCI_MMCONFIG is not set/CONFIG_PCI_MMCONFIG=y/; /CONFIG_MMC=y
 #sed -i '$a src-git diy1 https://github.com/xiaorouji/openwrt-passwall.git;main' feeds.conf.default
 #sed -i '$a src-git upx https://github.com/kuoruan/openwrt-upx.git' feeds.conf.default
 
-# change feeds.conf.default
-rm -rf feeds.conf.default
-wget https://github.com/Mattaclp/NewLEDE/raw/refs/heads/main/1806feeds.conf.default/feeds.conf.default
+# change 1806feeds.conf.default
+#rm -rf feeds.conf.default
+#wget https://github.com/Mattaclp/NewLEDE/raw/refs/heads/main/1806feeds.conf.default/feeds.conf.default
 
 # add passwall
 sed -i '$a src-git passwall_packages https://github.com/Openwrt-Passwall/openwrt-passwall-packages.git;main' feeds.conf.default
@@ -51,7 +51,7 @@ mv -f package-temp/luci-app-amlogic/luci-app-amlogic package/lean/
 rm -rf package-temp
 
 # Add OpenAppFilter
-git clone https://github.com/destan19/OpenAppFilter.git package/OpenAppFilter
+#git clone https://github.com/destan19/OpenAppFilter.git package/OpenAppFilter
 
 # Add my helloworld
 #sed -i '$a src-git helloworld https://github.com/Mattaclp/helloworld' feeds.conf.default
